@@ -4,33 +4,30 @@
 **Competition:** Bosch Future Mobility Challenge 2027  
 **Team:** MIK Hub Robotics
 
-This repository contains the team's BFMC project documentation, progress reports, and software. It distinguishes the supplied Bosch Brain baseline from modules and changes developed by MIK Hub Robotics.
+This repository is where we keep our BFMC project documentation, progress reports, and software. We distinguish the Bosch-provided Brain software from the code and changes developed by our team.
 
-## Current project stage
+## Our current project stage
 
-**Project Status 1 — Initial platform setup and operational validation**
+For Project Status 1, we have prepared the supplied vehicle platform, started the Bosch Brain environment on the Raspberry Pi, accessed the dashboard, checked the main hardware connections, and demonstrated manual vehicle operation. The dashboard provides a live camera view and vehicle/system information.
 
-The supplied Bosch Brain environment is running on the Raspberry Pi using the original SD card. The dashboard and camera live view are operational, and the vehicle has been physically demonstrated under dashboard-based manual speed and steering control. Autonomous driving has not yet been demonstrated.
-
-The next development stage is sensor-to-control integration, beginning with a review of the existing interfaces and a basic connection between environmental input and vehicle-control output.
+Our current driving demonstration is manual. We have not yet demonstrated autonomous driving. Our next development goal is to connect sensor information to a basic vehicle-control function.
 
 ## Repository structure
 
-- `monitoring/` — project plan and system architecture.
-- `Project status/` — periodic technical reports and video-link notes.
-- `src/main.py` — reserved entry point for team-developed code.
-- `src/Brain/` — supplied Bosch Brain software baseline; see its README and SOURCE-ORIGIN.md.
+- `monitoring/` — our project plan and system architecture.
+- `Project status/` — our periodic reports and progress-video information.
+- `src/main.py` — reserved entry point for code developed by our team.
+- `src/Brain/` — Bosch-provided Brain software baseline; see its README and SOURCE-ORIGIN.md.
 
-## Key documents
+## Main documents
 
-- [Project plan](monitoring/project-plan.md)
+- [Our project plan](monitoring/project-plan.md)
 - [System architecture](monitoring/Architecture.md)
 - [Project Status 1 folder](Project%20status/project%20status%201/)
 
-## Development and security notes
+## Development and security
 
-- Update the project plan and architecture when actual hardware or software interfaces change.
-- Record test results and evidence; do not describe planned functionality as completed.
-- Keep Bosch-provided baseline software distinguishable from team-developed or modified code.
-- Preserve upstream copyright and license notices.
-- Never commit passwords, tokens, private keys, or local configuration secrets. Use example values in tracked configuration files and keep real deployment settings local.
+- We update the project plan and architecture when our actual hardware or software interfaces change.
+- We record test results and evidence, and do not describe planned functions as completed.
+- We keep Bosch-provided software distinguishable from our own code and preserve upstream license notices.
+- We do not commit passwords, tokens, private keys, or other credentials.
