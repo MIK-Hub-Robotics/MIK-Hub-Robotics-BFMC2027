@@ -5,71 +5,54 @@
 **Competition:** Bosch Future Mobility Challenge 2027  
 **Last updated:** 20 December 2026
 
-## Project objective
+## Our objective
 
-Build on the supplied BFMC vehicle platform and progressively develop, integrate, and validate autonomous-driving functions. The team will keep the supplied Bosch software baseline identifiable and document all team-developed modules, interfaces, and test evidence.
+We aim to develop the supplied BFMC vehicle platform into a system capable of performing the autonomous-driving tasks required by the competition. We will build on the Bosch-provided Brain software, keep the supplied baseline distinguishable from our own changes, and document the results of our development and testing.
 
-## Current baseline — Project Status 1
+## Project Status 1 — our current baseline
 
-**Status: Completed / demonstrated**
+At this stage, we have prepared the vehicle platform, started the supplied Brain software environment on the Raspberry Pi, accessed the dashboard, checked the main hardware connections, and demonstrated manual vehicle operation. The camera live view is available through the dashboard. Our current demonstration is manual; we have not yet demonstrated autonomous driving.
 
-The initial platform setup and operational validation are complete. The team has:
+## Milestones
 
-- Started the supplied Bosch Brain environment on the Raspberry Pi using the original SD card.
-- Confirmed that the Brain software and dashboard are operational.
-- Verified the camera live view through the dashboard.
-- Checked the vehicle's main electrical/electronic connections and component integration.
-- Tested dashboard-based vehicle operation in manual mode, including speed and steering commands.
-- Demonstrated physical vehicle movement and manoeuvring on the team's test area.
-- Observed dashboard information including battery level, speed, steering angle, driving mode, camera feed, and Raspberry Pi/Nucleo resource indicators.
-
-**Evidence:** Project Status 1 technical report, dashboard screenshot, and the physical-vehicle progress video. The demonstration is manual; autonomous driving is not claimed at this stage.
-
-## Milestones and work packages
-
-| Milestone | Target date | Planned outcome and evidence | Status |
+| Milestone | Target date | Our target and evidence | Status |
 |---|---:|---|---|
-| Project Status 1 | 21 Dec 2026 | Initial setup; supplied Brain and dashboard operational; physical vehicle control demonstrated; report and video submitted | Completed |
-| Project Status 2 | 1 Feb 2027 | Connect environmental sensor input to a basic vehicle-control output (for example, camera information influencing steering); report and video | Planned |
-| Qualification | 8 Mar 2027 | Demonstrate autonomous lane keeping and basic reactions to standard obstacles/signs, including stopping at a stop sign; qualification video | Planned |
-| Project Status 3 | 12 Apr 2027 | Show further-developed autonomous functions, including complex intersection paths and appropriate obstacle responses; report and video | Planned |
+| Project Status 1 | 21 Dec 2026 | Initial platform setup, dashboard and camera operation, manual vehicle-control demonstration, report and video | Prepared for submission |
+| Project Status 2 | 1 Feb 2027 | Connect sensor input to a basic control output, such as steering; document and demonstrate the integration | Planned |
+| Qualification | 8 Mar 2027 | Demonstrate the autonomous-driving functions required by the qualification rules, including lane keeping and basic reactions to signs or obstacles | Planned |
+| Project Status 3 | 12 Apr 2027 | Report the progress of our further autonomous-driving development and provide the required evidence | Planned |
 
-Dates and submission instructions must be checked against the latest official BFMC announcements.
+We will verify all dates, formats, and submission instructions against the latest official BFMC announcements.
 
-## Next sprint — sensor-to-control integration
+## Next development phase
 
-**Target: Project Status 2, 1 February 2027**
+Our immediate goal is to connect information from the vehicle's sensors to its control logic. We will first review the current architecture and interfaces, then select a small and testable sensor-to-control function. For example, camera-derived information could be used to influence steering. We will validate each interface and test the result on the physical vehicle before describing it as completed.
 
-| Work package | Responsible | Planned activities | Expected evidence |
-|---|---|---|---|
-| Hardware and interfaces | Jaafar Dirani | Review the existing camera, IMU, wiring, embedded controller, and documented interfaces; identify integration needs and any proposed component changes | Updated hardware/interface notes and test observations |
-| Vehicle-control software | Yousef Asha and Jad Alouta | Review the Brain-to-Nucleo control path; prepare a safe, testable interface for using sensor-derived values in steering or speed commands | Code changes, interface notes, controlled test recording |
-| Perception development | Hammam | Investigate camera-based image processing and prepare an initial perception output suitable for later vehicle-control integration | Processing demonstration and sample output |
-| Integration and project coordination | Yousef Asha | Coordinate dependencies, maintain the plan and architecture, consolidate test evidence, and prepare the next report/video | Updated documentation and milestone review |
+| Work area | Responsible team members | Planned work |
+|---|---|---|
+| Hardware and embedded systems | Jaafar Dirani | Review the existing wiring, sensors, embedded controller, and communication interfaces; document any integration requirements. |
+| Software and vehicle control | Yousef Asha and Jad Alouta | Review the Brain-to-controller path and develop the software needed to use sensor-derived information in steering or speed control. |
+| Computer vision | Hammam | Develop and test camera-based image-processing functions that can provide useful information to the vehicle-control software. |
+| Integration and coordination | Yousef Asha, with the full team | Coordinate the work, maintain the architecture and project plan, combine the modules, and prepare test evidence and progress submissions. |
 
-### Design review and possible vehicle adaptation
+## Hardware and design review
 
-The team will review whether the current hardware and software arrangement is sufficient for the planned autonomous functions. If additional sensors, components, mounting changes, or a vehicle redesign are considered necessary, the team will first document the technical reason, compatibility, power/interface implications, and impact on the existing platform. Any changes requiring organizer approval will be submitted for approval before implementation. No unapproved hardware modification is assumed in this plan.
+We will assess whether the supplied hardware is sufficient for the functions we plan to implement. If we identify a need for additional sensors, components, mounting changes, or vehicle adaptations, we will document the technical reason and check compatibility with the existing platform. We will request organizer approval before making any changes that require it under the BFMC rules.
 
-## Qualification preparation
+## Qualification development
 
-After the sensor-to-control baseline is established, the team will develop and validate autonomous functions incrementally:
+After establishing a basic sensor-to-control connection, we plan to develop autonomous functions incrementally:
 
-1. Lane and road-boundary perception.
-2. Closed-loop steering response based on perception.
-3. Basic recognition and response to required traffic signs and obstacles.
-4. Intersection and manoeuvre logic.
-5. Repeatable testing with recorded inputs, outputs, and video evidence.
+1. Process camera and other available sensor data.
+2. Use perception results to influence steering or vehicle movement.
+3. Implement and test the required responses to traffic signs and obstacles.
+4. Develop intersection and manoeuvre logic according to the official challenge requirements.
+5. Repeat physical tests and record results so that each reported capability is supported by evidence.
 
-The qualification target is to demonstrate the functions specified by the official BFMC requirements; planned functions must not be reported as completed until physically tested.
+We will mark a function as completed only after we have implemented and tested it. Planned work will remain marked as planned until then.
 
-## Project monitoring and evidence
+## How we will track progress
 
-For every sprint, record the task, owner, target date, status, dependencies, implementation notes, test result, and evidence. Keep the architecture and plan synchronized with actual software/hardware changes. Store each report and its video-link note in the corresponding `Project status/project status N/` folder. Submit the report (maximum two pages) and media file (maximum three minutes and 50 MB) through the BFMC website by the published deadline. The video is uploaded to the website; if a YouTube link is used in this repository, record it in the relevant `progress-video-N.txt` file.
+For each sprint, we will record the task, responsible team member, target date, status, dependencies, implementation notes, test result, and supporting evidence. We will update this plan and our system architecture when our actual implementation changes.
 
-## Team responsibilities
-
-- **Yousef Asha — Team Leader:** coordination, software and vehicle-control work, system integration, planning, and reporting.
-- **Jaafar Dirani — Electronics and Embedded Systems:** hardware inspection, wiring, sensors, embedded interfaces, and component communication.
-- **Jad Alouta — Software and Vehicle Control:** Python/C++ development, steering and speed-control logic, and software integration.
-- **Hammam — AI and Computer Vision:** image processing and development of perception-related functions.
+We will keep each progress report and its video-link note in the corresponding folder under `Project status/`. We will follow the official BFMC submission instructions for report length, video duration and file size, file formats, and submission deadlines.
