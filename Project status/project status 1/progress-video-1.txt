@@ -1,3 +1,8 @@
-Progress video 1 URL: TO BE ADDED
+Project Status 1 — progress video
 
-Replace this line with the shareable video URL after the progress video has been uploaded.
+Video file prepared for the BFMC website submission: Submittion 1.mp4
+Format: MP4 (H.264 video / AAC audio)
+Duration: 2 minutes 17 seconds
+File size: approximately 28.7 MB
+
+The BFMC regulation requires the video to be uploaded through the competition website. A GitHub video link is optional and, if added here, must be a YouTube URL. No public YouTube URL has been supplied for this submission.
