@@ -1,8 +1,8 @@
-Project Status 1 — progress video
+Project Status 1 — video file details
 
-Video file prepared for the BFMC website submission: Submittion 1.mp4
-Format: MP4 (H.264 video / AAC audio)
+Local file: Submittion 1 Mik Hub Robotics.mp4
+Format: MP4
 Duration: 2 minutes 17 seconds
-File size: approximately 28.7 MB
+Approximate file size: 28.7 MB
 
-The BFMC regulation requires the video to be uploaded through the competition website. A GitHub video link is optional and, if added here, must be a YouTube URL. No public YouTube URL has been supplied for this submission.
+Submit this MP4 through the BFMC Project Status 1 website form. The video is not stored in this repository. No public YouTube link is included; a GitHub video link is optional and must use YouTube.

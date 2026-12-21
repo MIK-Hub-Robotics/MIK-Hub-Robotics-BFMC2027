@@ -10,4 +10,6 @@ This directory contains a copy of the Bosch Future Mobility Challenge Brain repo
 
 The original Bosch license is retained in LICENSE. Keep Bosch copyright and license notices when modifying or redistributing this code.
 
-The dashboard password has not been changed in this copy. Configure it only in a local/private deployment workflow; do not commit a password hash to this public repository.
+## Dashboard security note
+
+The frontend source currently contains a hard-coded MD5 password hash. Because this repository is public and the check runs in client-side code, treat the value as exposed and do not rely on it as server-side authentication. Before using the dashboard on an untrusted network, replace the check with server-side authentication and rotate any real password represented by the hash.

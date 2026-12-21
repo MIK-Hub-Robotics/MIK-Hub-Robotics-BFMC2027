@@ -1,34 +1,31 @@
 # System Architecture — BFMC 2027
 
 **Team:** MIK Hub Robotics  
-**Status:** Working document. Confirm details against the supplied Bosch documentation, source code, and tests before treating them as final.
+**Status:** Project Status 1 baseline. This describes the supplied Bosch Brain software and the manual-control setup reported by our team. We have not demonstrated autonomous control.
 
-## Purpose
+## Current data flow
 
-This document describes the hardware and software architecture used by the team for BFMC 2027.
+```mermaid
+flowchart LR
+  Camera[Vehicle camera] --> CameraProcess[Brain camera process]
+  CameraProcess --> Gateway[Brain gateway and message queues]
+  Gateway --> Dashboard[Dashboard live camera and vehicle status]
+  Dashboard -->|Manual speed and steering commands| Gateway
+  Gateway --> SerialHandler[Brain serial handler]
+  SerialHandler <-->|Serial connection| Nucleo[Nucleo / STM32 controller]
+  Nucleo --> Actuators[Drive and steering hardware]
+```
 
-## Platform overview
+## Components
 
-The supplied platform includes a Raspberry Pi-based high-level computer and an STM32-based embedded controller. The high-level software is used for functions such as camera processing, decision-making, and communication with the embedded controller. The embedded controller handles low-level vehicle control.
+- **Raspberry Pi:** Runs the supplied Bosch Brain application.
+- **Brain processes:** The supplied entry point starts the gateway, dashboard, camera, traffic-communication, and serial-handler processes, then initializes the state machine.
+- **Dashboard:** Displays the camera feed and vehicle information and provides manual speed and steering controls.
+- **Camera process:** Publishes camera frames for the Brain software and dashboard.
+- **Serial handler:** Manages communication between the Raspberry Pi and Nucleo.
+- **Nucleo / STM32:** Runs the embedded platform code that controls the vehicle hardware.
+- **Team code:** `src/main.py` is currently a placeholder. We have not added an autonomous-driving module yet.
 
-The exact interfaces, message formats, and responsibilities must be verified from the supplied platform documentation and source code.
+## Current validation
 
-## Functional flow
-
-1. Sensors provide input to the vehicle software.
-2. High-level software processes sensor data and determines control commands.
-3. Commands are sent to the embedded controller through the platform's documented interface.
-4. The embedded controller operates the steering and propulsion systems.
-5. Feedback and test observations are recorded for validation.
-
-## Interfaces to document and verify
-
-- Camera input and image-processing pipeline.
-- IMU data access and interpretation.
-- Communication between the high-level computer and embedded controller.
-- Steering and motor command interfaces.
-- Dashboard, telemetry, and manual-control interfaces.
-
-## Validation record
-
-Only mark an interface as verified after testing it on the vehicle. Add confirmed diagrams, software versions, message details, and links to test evidence as the team establishes them.
+Our Project Status 1 report records that the Brain software starts, the dashboard and camera view are available, and the vehicle responds to manual controls. These checks describe the current baseline. We will add exact message details and test results to this document as we verify the sensor-to-control interfaces.
