@@ -5,7 +5,7 @@
 
 ## Our current work
 
-We prepared the supplied vehicle, started the Bosch Brain software on the Raspberry Pi, opened the dashboard and camera view, checked the main hardware connections, and drove the vehicle with manual speed and steering control. We have not implemented autonomous driving yet.
+We prepared the supplied vehicle, started the Bosch Brain software on the Raspberry Pi, opened the dashboard and camera view, checked the main hardware connections, and drove the vehicle with manual speed and steering control. We have not implemented autonomous driving yet. We have also submitted our team photo.
 
 ## How we will make progress
 
@@ -28,7 +28,7 @@ Our first software goal is to connect one sensor input to a basic vehicle-contro
 
 | Milestone | Target date | Our target | Status |
 |---|---:|---|---|
-| Project Status 1 | 21 Dec 2026 | Set up the vehicle and demonstrate manual control; prepare the report and video | Manual-control demonstration and submission files prepared |
+| Project Status 1 | 21 Dec 2026 | Set up the vehicle and demonstrate manual control; prepare the report and video | Manual-control demonstration and submission files prepared; team photo submitted |
 | Project Status 2 | 1 Feb 2027 | Connect input data to a basic control output, such as camera data to steering | Planned |
 | Qualification | 8 Mar 2027 | Demonstrate lane keeping and basic reactions to signs or obstacles | Planned |
 | Project Status 3 | 12 Apr 2027 | Show further progress on autonomous driving and provide test evidence | Planned |
