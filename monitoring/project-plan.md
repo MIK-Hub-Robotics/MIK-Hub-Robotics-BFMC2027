@@ -1,56 +1,38 @@
 # Project Plan — BFMC 2027
 
 **Team:** MIK Hub Robotics  
-**Institution:** University of Pécs  
-**Competition:** Bosch Future Mobility Challenge 2027  
-**Last updated:** 21 December 2026
+**Institution:** University of Pécs
 
-## Our objective
+## Our current work
 
-We want to develop the supplied BFMC vehicle into a system that can perform the competition's autonomous-driving tasks. We will build on the Bosch Brain software, keep that supplied baseline separate from our own code, and record tests before we describe a function as complete.
+We prepared the supplied vehicle, started the Bosch Brain software on the Raspberry Pi, opened the dashboard and camera view, checked the main hardware connections, and drove the vehicle with manual speed and steering control. We have not implemented autonomous driving yet.
 
-## Project Status 1 — where we are now
+## How we will make progress
 
-We prepared the supplied vehicle, started the Bosch Brain environment on the Raspberry Pi, opened the dashboard, checked the main hardware connections, and demonstrated manual vehicle operation. The dashboard shows the live camera view and vehicle status. We have not demonstrated autonomous driving yet.
+We will divide the work by each member’s area and agree on a small task and an owner before starting it. We will share what we learn, bring the work together, and test each change on the vehicle. After each test, we will record the result and update the plan to match what we have actually completed.
 
-For this stage, we used the supplied vehicle platform, Raspberry Pi, Nucleo controller, Bosch Brain software, dashboard, and camera. Our report describes the manual-control checks and current limits.
+We are waiting for the faculty to provide the test map. Once it is available, we will use it to test the robot on the map. While we wait, we will review the current vehicle setup, trace the existing camera and control paths, and prepare the checks we want to run on the map.
+
+Our first software goal is to connect one sensor input to a basic vehicle-control output. We will test that connection, then build and test additional functions for lane keeping, signs, obstacles, and intersections.
+
+## Team members and responsibilities
+
+| Member | Role or area | Responsibilities |
+|---|---|---|
+| Yousef Asha | Team Leader | Team coordination, software and vehicle-control work, system integration, planning, and reporting |
+| Jaafar Aldirany | Electronics and embedded systems | Hardware inspection, wiring, sensors, and component communication |
+| Jad Alouta | Software and vehicle control | Python/C++ development, steering, and speed-control logic |
+| Hemam Almarashdi | AI and computer vision | Image processing and development of perception-related functions |
 
 ## Milestones
 
-| Milestone | Target date | Our target and evidence | Status |
+| Milestone | Target date | Our target | Status |
 |---|---:|---|---|
-| Project Status 1 | 21 Dec 2026 | Platform setup, dashboard and camera operation, manual vehicle-control demonstration, report and video | Report and local video prepared; website submission pending |
-| Project Status 2 | 1 Feb 2027 | Connect sensor input to a basic control output, such as steering; document and demonstrate the integration | Planned |
-| Qualification | 8 Mar 2027 | Demonstrate lane keeping and basic reactions to standard signs or obstacles | Planned |
-| Project Status 3 | 12 Apr 2027 | Report our further autonomous-driving progress and provide supporting evidence | Planned |
+| Project Status 1 | 21 Dec 2026 | Set up the vehicle and demonstrate manual control; prepare the report and video | Manual-control demonstration and submission files prepared |
+| Project Status 2 | 1 Feb 2027 | Connect input data to a basic control output, such as camera data to steering | Planned |
+| Qualification | 8 Mar 2027 | Demonstrate lane keeping and basic reactions to signs or obstacles | Planned |
+| Project Status 3 | 12 Apr 2027 | Show further progress on autonomous driving and provide test evidence | Planned |
 
-## Our next development phase
+## How we will track our work
 
-Our next step is to trace the existing Brain-to-Nucleo command path and choose one small sensor-to-control function. We will test the input, output, and vehicle response on the physical car before calling the function complete. If camera-derived information is suitable, we may use it to influence steering.
-
-| Work area | Responsible team members | Planned work |
-|---|---|---|
-| Hardware and embedded systems | Jaafar Dirani | Review the wiring, sensors, embedded controller, and communication interfaces; record the integration requirements. |
-| Software and vehicle control | Yousef Asha and Jad Alouta | Trace the Brain-to-controller path and develop the software for a first sensor-to-control function. |
-| Computer vision | Hammam | Test camera-based image processing that can provide useful information to vehicle control. |
-| Integration and coordination | Yousef Asha, with the full team | Coordinate modules, update this plan and the architecture, and record test evidence. |
-
-## Hardware and design review
-
-We will first check whether the supplied hardware supports the functions we plan to build. If we identify a need for extra sensors, components, or vehicle changes, we will record the reason and check compatibility with the platform. We will request organizer approval before making changes that require it under the BFMC rules.
-
-## Qualification development
-
-After we establish a basic sensor-to-control connection, we plan to develop the required autonomous features step by step:
-
-1. Process camera and other available sensor data.
-2. Use perception results to influence steering or vehicle movement.
-3. Implement and test responses to traffic signs and obstacles.
-4. Develop intersection and manoeuvre logic against the official requirements.
-5. Repeat physical tests and record evidence for each reported capability.
-
-## How we will track progress
-
-For each sprint, we will record the task, owner, target date, status, dependencies, implementation notes, test result, and supporting evidence. We will update the plan and architecture when our actual implementation changes.
-
-We will save each progress report and video note in its matching folder under `Project status/`. We will submit the report and video through the BFMC website and follow its current file and deadline requirements.
+For each task, we will record the owner, current status, changes made, and test result. We will review integration results together and keep the project plan and architecture aligned with the vehicle and software we have tested.
