@@ -10,7 +10,7 @@ We are developing the supplied BFMC vehicle toward autonomous driving. Our next 
 
 ## Current status
 
-We prepared the supplied vehicle, started the Bosch Brain software on the Raspberry Pi, checked the main hardware connections, opened the dashboard and camera view, and drove the vehicle with manual speed and steering control. Autonomous functions have not yet been implemented. We have also submitted our team photo.
+We prepared the supplied vehicle, started the Bosch Brain software on the Raspberry Pi, checked the main hardware connections, opened the dashboard and camera view, and drove the vehicle with manual speed and steering control. Autonomous functions have not yet been implemented.
 
 ## Vehicle redesign
 
