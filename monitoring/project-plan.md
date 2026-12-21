@@ -3,7 +3,7 @@
 **Team:** MIK Hub Robotics  
 **Institution:** University of Pécs  
 **Competition:** Bosch Future Mobility Challenge 2027  
-**Last updated:** 20 December 2026
+**Last updated:** 21 December 2026
 
 ## Our objective
 
