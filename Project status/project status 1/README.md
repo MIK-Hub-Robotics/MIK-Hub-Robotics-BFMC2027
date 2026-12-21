@@ -1,12 +1,6 @@
 # Project Status 1
 
-This folder contains our first BFMC progress report and the note for our video submission.
+We prepared the supplied vehicle, started the Bosch Brain software on the Raspberry Pi, checked the main hardware connections, opened the dashboard and camera view, and drove the vehicle with manual speed and steering control. We have not implemented autonomous driving yet. We have also submitted our team photo.
 
-- `report-1.pdf` is our two-page technical report.
-- `progress-video-1.txt` records the name, duration, and approximate size of the MP4 we plan to submit.
-
-Upload both the report and MP4 through the BFMC website form. The MP4 itself is not stored in this repository. A GitHub video link is optional; if we add one, it must be a YouTube URL.
-
-Our current demo is manual vehicle control with the supplied Bosch Brain software. We have not demonstrated autonomous driving at this stage.
-
-**BFMC deadline:** 21 December 2026, 23:59 Romanian local time.
+- [Report](report-1.pdf)
+- [Video details](progress-video-1.txt)

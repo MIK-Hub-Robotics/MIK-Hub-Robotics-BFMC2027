@@ -1,8 +1,7 @@
-Project Status 1 — video file details
+Project Status 1 video
 
-Local file: Submittion 1 Mik Hub Robotics.mp4
-Format: MP4
+The video shows our vehicle being driven in manual mode on our test area.
+
+File: Submittion 1 Mik Hub Robotics.mp4
 Duration: 2 minutes 17 seconds
 Approximate file size: 28.7 MB
-
-Submit this MP4 through the BFMC Project Status 1 website form. The video is not stored in this repository. No public YouTube link is included; a GitHub video link is optional and must use YouTube.
