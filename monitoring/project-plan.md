@@ -1,19 +1,34 @@
 # Project Plan — BFMC 2027
 
 **Team:** MIK Hub Robotics  
-**Institution:** University of Pécs
+**Institution:** University of Pécs  
+**Competition:** Bosch Future Mobility Challenge 2027
 
-## Our current work
+## Project direction
 
-We prepared the supplied vehicle, started the Bosch Brain software on the Raspberry Pi, opened the dashboard and camera view, checked the main hardware connections, and drove the vehicle with manual speed and steering control. We have not implemented autonomous driving yet. We have also submitted our team photo.
+We are developing the supplied BFMC vehicle toward autonomous driving. Our next stage combines a vehicle redesign with the development and integration of software, sensing, and control functions. We will document design decisions and update this plan as the work progresses.
 
-## How we will make progress
+## Current status
 
-We will divide the work by each member’s area and agree on a small task and an owner before starting it. We will share what we learn, bring the work together, and test each change on the vehicle. After each test, we will record the result and update the plan to match what we have actually completed.
+We prepared the supplied vehicle, started the Bosch Brain software on the Raspberry Pi, checked the main hardware connections, opened the dashboard and camera view, and drove the vehicle with manual speed and steering control. Autonomous functions have not yet been implemented. We have also submitted our team photo.
 
-We are waiting for the faculty to provide the test map. Once it is available, we will use it to test the robot on the map. While we wait, we will review the current vehicle setup, trace the existing camera and control paths, and prepare the checks we want to run on the map.
+## Vehicle redesign
 
-Our first software goal is to connect one sensor input to a basic vehicle-control output. We will test that connection, then build and test additional functions for lane keeping, signs, obstacles, and intersections.
+We are reviewing the current vehicle layout and hardware to determine how the platform should be redesigned to support our development goals. We will consider the vehicle structure, sensor and electronics arrangement, wiring, and the interfaces used by the software. Hardware, embedded, software, and computer-vision work will be coordinated so that the redesigned platform and its control system fit together.
+
+As the design is agreed, we will record the selected changes and their purpose in the project documentation. We will check each change for compatibility with the supplied platform before integrating it.
+
+## Development and integration approach
+
+We will divide work across the team’s areas, agree on a responsible owner and expected result for each task, and share findings as the work develops. We will build and integrate the redesigned platform and vehicle functions in stages. Camera data and other available sensor inputs will be assessed together to determine how they can support perception and vehicle control.
+
+For each integrated change, we will check the relevant inputs, outputs, and vehicle response. We will use the results to resolve issues, plan the next task, and update the architecture to reflect the system we have actually built and tested.
+
+## Test plan and map dependency
+
+We are waiting for the faculty to provide the test map. While we wait, we will review the current platform, identify the tests needed for the redesign and software integration, and prepare the equipment and test steps.
+
+After receiving the map, we will use it to test the vehicle and its integrated functions. For each test, we will record the configuration, purpose, observations, result, and follow-up work. We will repeat tests after changes and use the evidence to track progress.
 
 ## Team members and responsibilities
 
@@ -33,6 +48,6 @@ Our first software goal is to connect one sensor input to a basic vehicle-contro
 | Qualification | 8 Mar 2027 | Demonstrate lane keeping and basic reactions to signs or obstacles | Planned |
 | Project Status 3 | 12 Apr 2027 | Show further progress on autonomous driving and provide test evidence | Planned |
 
-## How we will track our work
+## Progress review
 
-For each task, we will record the owner, current status, changes made, and test result. We will review integration results together and keep the project plan and architecture aligned with the vehicle and software we have tested.
+We will track each task by its owner, status, design or software changes, dependencies, and test result. We will review progress together and update the project plan and architecture when the vehicle or software changes.
